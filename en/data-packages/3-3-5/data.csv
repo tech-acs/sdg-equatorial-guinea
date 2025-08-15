@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,461503
+2011,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,462546
+2012,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,463562
+2013,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,464044
+2014,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,465031
+2015,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,466357
+2016,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,428948
+2017,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,429326
+2018,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,429326
+2019,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,429326
+2020,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,429326
+2021,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,668511
+2022,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,668511
+2023,A,0,Aggregation across diseases,WHO Global Health Observatory,SH_TRP_INTVN,226,NUMBER,2025-02-13T00:00:00,2023,1046007

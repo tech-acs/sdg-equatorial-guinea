@@ -1,0 +1,24 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2015,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2016,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2017,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2018,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2019,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2020,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,70.0
+2021,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,80.0
+2022,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_2GNTWK,226,PT,2025-03-06T00:00:00,2022,,80.0
+2015,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,0.0
+2016,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,10.95
+2017,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,50.0
+2018,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,60.0
+2019,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,60.0
+2020,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,60.0
+2021,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,65.0
+2022,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_3GNTWK,226,PT,2025-03-06T00:00:00,2022,,65.0
+2015,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_4GNTWK,226,PT,2025-03-06T00:00:00,2022,,0.0
+2016,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_4GNTWK,226,PT,2025-03-06T00:00:00,2022,,0.0
+2017,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_4GNTWK,226,PT,2025-03-06T00:00:00,2022,,0.0
+2021,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_4GNTWK,226,PT,2025-03-06T00:00:00,2022,,65.0
+2022,A,0,Órgano Regulador de las Telecomunicaciones,IT_MOB_4GNTWK,226,PT,2025-03-06T00:00:00,2022,,65.0
+2021,A,0,Data based on the ITU DataHub,IT_MOB_5GNTWK,226,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2022,A,0,Data based on the ITU DataHub,IT_MOB_5GNTWK,226,PT,2025-03-08T00:00:00,2023,Data not available,0.0

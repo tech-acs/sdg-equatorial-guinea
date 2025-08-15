@@ -1,0 +1,21 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,ILO estimates based on national sources,SI_COV_BENFTS,226,None,None,PT,2025-03-15T00:00:00,2021,5.17
+2021,A,0,ILO estimates based on national sources,SI_COV_CHLD,226,None,Y0T14,PT,2025-03-15T00:00:00,2021,1.36
+2021,A,0,ILO estimates based on national sources,SI_COV_DISAB,226,None,None,PT,2025-03-15T00:00:00,2021,0.13
+2021,A,0,ILO estimates based on national sources,SI_COV_MATNL,226,F,Y15T49,PT,2025-03-15T00:00:00,2021,0.47
+2021,A,0,ILO estimates based on national sources,SI_COV_PENSN,226,None,Y_GE65,PT,2025-03-15T00:00:00,2021,3.67
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,None,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,None,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,None,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,None,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,F,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,F,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,F,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,F,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,M,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,M,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,M,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,226,M,Y_GE15,PT,2025-03-15T00:00:00,2022,0.0
+2021,A,0,ILO estimates based on national sources,SI_COV_VULN,226,None,None,PT,2025-03-15T00:00:00,2021,0.55
+2019,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,226,None,Y_GE15,PT,2025-03-15T00:00:00,2021,14.5
+2021,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,226,None,Y_GE15,PT,2025-03-15T00:00:00,2021,13.01
